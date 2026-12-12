@@ -4,9 +4,9 @@
 
 ZIX Launcher is a minimalist Android home screen with a widget workspace, a searchable text-first app drawer, and separate Personal and Work tabs on devices with a work profile.
 
-## Home screen
+## Screenshot gallery
 
-<p align="center"><img src="docs/home-screen.png" width="320" alt="ZIX home screen on a Redmi Note 11 with battery and time widgets, a search widget, and text shortcuts"></p>
+![ZIX Launcher Home, Personal app drawer, and Settings on a Redmi Note 11](docs/screenshot-gallery.png)
 
 ## Features
 
