@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-labelledby="title">
-  <title id="title">Download APK</title>
-  <rect x=".5" y=".5" width="219" height="55" rx="13" fill="#152220" stroke="#50645e" />
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="56" viewBox="0 0 169 56" role="img" aria-labelledby="title">
+  <title id="title">Download</title>
+  <rect x=".5" y=".5" width="168" height="55" rx="13" fill="#152220" stroke="#50645e" />
   <rect x="10" y="9" width="38" height="38" rx="9" fill="#a5e4ca" />
   <path d="M29 18v13m-5-5 5 5 5-5m-12 8v3h14v-3" fill="none" stroke="#132621" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="60" y="34" fill="#f3faf7" font-family="system-ui, sans-serif" font-size="16" font-weight="650">Download APK</text>
-  <path d="m195 24 4 4-4 4" fill="none" stroke="#a5e4ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="60" y="34" fill="#f3faf7" font-family="system-ui, sans-serif" font-size="16" font-weight="650">Download</text>
+  <path d="m144 24 4 4-4 4" fill="none" stroke="#a5e4ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

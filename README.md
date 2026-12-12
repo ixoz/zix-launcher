@@ -20,11 +20,11 @@ ZIX Launcher is a minimalist Android home screen with a widget workspace, a sear
 
 ## Install
 
-[![Download ZIX Launcher APK](docs/download-apk.svg)](https://github.com/ixoz/zix-launcher/releases/download/v1.22/ZIXLauncher-1.22.apk)
+[![Download](docs/download-apk.svg)](https://github.com/ixoz/zix-launcher/releases/download/v1.22/ZIXLauncher-1.22.apk)
 
 [Release notes and other downloads](https://github.com/ixoz/zix-launcher/releases/latest)
 
-ZIX Launcher supports Android 9 and later. Open the downloaded APK on your phone, install it, and select **ZIX Launcher** in Android’s default Home app settings.
+**Android 9 or later.** One universal download supports 32-bit ARM (`armeabi-v7a`), 64-bit ARM (`arm64-v8a`), and x86/x86_64 Android devices. Open the downloaded file, install it, and select **ZIX Launcher** in Android’s default Home app settings.
 
 On MIUI 14, Xiaomi’s System Launcher handles native full-screen navigation gestures. Its widget picker can also add ZIX Launcher’s battery and clock widgets.
 
