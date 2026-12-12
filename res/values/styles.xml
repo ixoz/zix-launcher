@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Plain Home</string>
+    <color name="background">#131616</color>
+    <color name="foreground">#F1F1EA</color>
+    <color name="muted">#ADB8B4</color>
+    <style name="PlainTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:colorAccent">#BDDFCA</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="PlainLight" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAFAF8</item>
+        <item name="android:statusBarColor">#FAFAF8</item>
+        <item name="android:navigationBarColor">#FAFAF8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#246046</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PlainAmoled" parent="PlainTheme">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#BDDFCA</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

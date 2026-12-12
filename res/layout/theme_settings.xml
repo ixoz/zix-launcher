@@ -1,0 +1,10 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Theme" android:textSize="36sp" android:accessibilityHeading="true" android:paddingBottom="20dp" />
+        <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/theme_choices">
+            <RadioButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/light" android:text="Light" android:minHeight="48dp" android:saveEnabled="false" />
+            <RadioButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/dark" android:text="Dark" android:minHeight="48dp" android:saveEnabled="false" />
+            <RadioButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/amoled" android:text="Pure AMOLED" android:minHeight="48dp" android:saveEnabled="false" />
+        </RadioGroup>
+    </LinearLayout>
+</ScrollView>

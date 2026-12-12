@@ -1,0 +1,9 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Navigation" android:textSize="36sp" android:accessibilityHeading="true" android:paddingBottom="20dp" />
+        <Switch android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/navigation" android:minHeight="64dp" android:text="Hide navigation bar" />
+        <Switch android:id="@+id/status_bar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="64dp"
+            android:text="Hide status bar" />
+    </LinearLayout>
+</ScrollView>
