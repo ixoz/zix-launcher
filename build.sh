@@ -28,5 +28,5 @@ if [[ ! -f "$key" ]]; then
         -dname 'CN=Android Debug,O=Android,C=US'
 fi
 "$ANDROID_BUILD_TOOLS/apksigner" sign --ks "$key" --ks-pass pass:android \
-    --out "$out/PlainHome.apk" "$out/aligned.apk"
-"$ANDROID_BUILD_TOOLS/apksigner" verify "$out/PlainHome.apk"
+    --out "$out/ZIXLauncher.apk" "$out/aligned.apk"
+"$ANDROID_BUILD_TOOLS/apksigner" verify "$out/ZIXLauncher.apk"

@@ -82,7 +82,7 @@ final class AppCatalog {
                     if (info == null || !UserManager.USER_TYPE_PROFILE_MANAGED.equals(info.getUserType())) continue;
                 } else {
                     // Older launcher APIs expose profile badging, but not the user type.
-                    String probe = "Plain Home";
+                    String probe = context.getString(R.string.app_name);
                     if (probe.contentEquals(context.getPackageManager().getUserBadgedLabel(probe, user))) continue;
                 }
                 work.present = true;

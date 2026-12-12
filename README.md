@@ -1,21 +1,35 @@
-# Plain Home
+<p align="center"><img src="docs/zix-logo.svg" alt="ZIX logo" width="96"></p>
 
-Plain Home is a minimal Android launcher with a widget workspace and a searchable, text-first app drawer.
+# ZIX Launcher
 
-Home starts blank. Swipe up on Home to open the app drawer. Pull down at the top of the drawer to return Home. Swipe left and right to change home pages. While dragging a widget, hold it near the right edge until the next page opens, then release. At the last page, this creates a new page when you drop the widget. Hold empty space and choose Add widget. Hold a widget preview, drag it onto Home, and release to place it. Widgets beneath the drop move into nearby free space and keep their size. Tap a preview for automatic placement. Hold and drag an existing widget to move it. Each widget uses its provider’s controls and setup screen. The drawer lists apps by name. Tap an app to launch it, or type in Search apps to find it. Search the widget picker by widget or app name. Plain Home’s battery and clock widgets scale their text when resized.
+ZIX Launcher is a minimalist Android home screen with a widget workspace, a searchable text-first app drawer, and separate Personal and Work tabs on devices with a work profile.
 
-Tap the three dots to open Settings. Under Icons, choose whether the drawer hides icons, uses themed colors, or shows the apps’ original colors. Under Display, set drawer text size on a 0–10 scale. Under Keyboard, choose whether to open the keyboard with the drawer and whether to auto-open a single match after typing at least two characters. Choose Light, Dark, or Pure AMOLED to theme the launcher and widget. Under Navigation, **Hide navigation bar** is off by default and applies only while the launcher is open. Swipe inward from the navigation edge to reveal the bar temporarily. Android manages gesture and button navigation.
+## Features
 
-Long-press an app in the drawer to rename it or add a resizable text shortcut to Home. Enable **Settings → Widgets → Lock Home layout** to protect widget and shortcut positions and sizes.
+- **Widget-first Home** with horizontal pages, a searchable widget picker, drag placement, resizing, and a layout lock.
+- **Text shortcuts** that you can rename, move, and resize. Swipe up to open the app drawer and pull down from the top of the list to return Home.
+- **Personal and Work apps** in separate tabs when Android exposes a work profile.
+- **Custom appearance** with Light, Dark, and Pure AMOLED themes, adjustable text size, and optional themed or full-color app icons.
+- **Quick search** with optional keyboard focus and launch-on-single-match.
+- **Built-in widgets** for battery level, time, and battery with a clock that shows seconds.
+- **Optional double-tap lock** on supported devices after Android grants screen-lock permission.
 
-## MIUI 14 with native gestures
+## Install
 
-1. Keep System Launcher selected as the default home app.
-2. Open Settings → Home screen → System navigation and choose Gestures.
-Xiaomi’s System Launcher handles native gestures on MIUI 14. Its widget picker can also add Plain Home’s battery and clock widgets.
+ZIX Launcher supports Android 9 and later. Build the APK using the steps below, install it, and select **ZIX Launcher** in Android’s default Home app settings.
 
-## Build and install
+On MIUI 14, Xiaomi’s System Launcher handles native full-screen navigation gestures. Its widget picker can also add ZIX Launcher’s battery and clock widgets.
 
-Use JDK 17, Android SDK Platform 35, and Android Build Tools 34. Set `JAVA_HOME`, `ANDROID_JAR` (the full path to the platform's `android.jar`), and `ANDROID_BUILD_TOOLS` (the full path to the build-tools directory). Run `./build.sh`. It produces a debug-signed `build/PlainHome.apk`.
+## Build from source
 
-Install with `adb install -r build/PlainHome.apk` or open the APK in the phone's file manager. The drawer shows Personal and Work tabs when a work profile is detected. Search applies to the selected profile. It requests no runtime permissions.
+Use JDK 17, Android SDK Platform 35, and Android SDK Build Tools 34. Set the paths for your installation and run the build script.
+
+```sh
+export JAVA_HOME=/path/to/jdk-17
+export ANDROID_JAR=/path/to/android-sdk/platforms/android-35/android.jar
+export ANDROID_BUILD_TOOLS=/path/to/android-sdk/build-tools/34.0.0
+./build.sh
+adb install -r build/ZIXLauncher.apk
+```
+
+The build generates a local debug signing key. Keep the same key for future updates to your installation. Generated APKs and the key stay in the local build folder.

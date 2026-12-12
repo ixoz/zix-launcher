@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Plain Home</string>
+    <string name="app_name">ZIX Launcher</string>
     <color name="background">#131616</color>
     <color name="foreground">#F1F1EA</color>
     <color name="muted">#ADB8B4</color>

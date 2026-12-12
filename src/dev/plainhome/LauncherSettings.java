@@ -199,7 +199,7 @@ public final class LauncherSettings extends LauncherActivity {
                     startActivityForResult(new Intent(DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN)
                         .putExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN, ScreenLock.component(this))
                         .putExtra(DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                            "Allow Plain Home to lock your phone when you double-tap empty space on Home."),
+                            "Allow ZIX Launcher to lock your phone when you double-tap empty space on Home."),
                         ACTIVATE_SCREEN_LOCK);
                 } catch (ActivityNotFoundException | SecurityException unavailable) {
                     Toast.makeText(this, "Screen lock approval is unavailable", Toast.LENGTH_SHORT).show();
