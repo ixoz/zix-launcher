@@ -20,7 +20,9 @@ ZIX Launcher is a minimalist Android home screen with a widget workspace, a sear
 
 ## Install
 
-[**Download ZIX Launcher v1.22 APK**](https://github.com/ixoz/zix-launcher/releases/download/v1.22/ZIXLauncher-1.22.apk) · [Latest release](https://github.com/ixoz/zix-launcher/releases/latest)
+[![Download ZIX Launcher APK](docs/download-apk.svg)](https://github.com/ixoz/zix-launcher/releases/download/v1.22/ZIXLauncher-1.22.apk)
+
+[Release notes and other downloads](https://github.com/ixoz/zix-launcher/releases/latest)
 
 ZIX Launcher supports Android 9 and later. Open the downloaded APK on your phone, install it, and select **ZIX Launcher** in Android’s default Home app settings.
 
